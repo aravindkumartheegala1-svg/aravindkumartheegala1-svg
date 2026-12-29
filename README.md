@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Aravind Kumar Theegala
 
 Entry-level **Cybersecurity / SOC Analyst** based in Hyderabad, India, focused on SIEM deployment, network traffic analysis, and structured lab documentation.
